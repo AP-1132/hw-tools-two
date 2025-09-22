@@ -1,0 +1,29 @@
+.blog-two {
+  h1 {
+    font-size: 52px;
+    text-align: center;
+  }
+  p {
+    font-size: 20px;
+  }
+  .tag-line {
+    font-style: italic;
+    text-align: center;
+  }
+
+  .blog-two-hero {
+    width: 100%;
+    height: 400px;
+    margin-top: 50px;
+    background-image: url("../images/desert.jpg");
+    background-color: red;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+  }
+  .blog-two-content {
+    padding-top: 50px;
+    padding-bottom: 75px;
+    font-size: 20px;
+  }
+}
